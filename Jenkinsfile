@@ -10,13 +10,13 @@ pipeline {
 
         stage('Build') {
             steps {
-                bat 'python first.py'
+                sh 'python3 first.py'
             }
         }
 
         stage('Test') {
             steps {
-                bat 'echo "Executed successfully!"'
+                sh 'echo "Executed successfully!"'
             }
         }
     }
